@@ -11,7 +11,6 @@ public class Program {
             Connection conexao = DriverManager.getConnection(url, usuario, senha);
             System.out.println("Conexao bem-sucedida com o MySQL!");
 
-            // Criar um statement e executar o comando
             Statement stmt = conexao.createStatement();
             ResultSet rs = stmt.executeQuery("SHOW TABLES");
 
