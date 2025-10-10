@@ -4,7 +4,7 @@ public class Program {
     public static void main(String[] args) {
 
         String url = "jdbc:mysql://127.0.0.1:3306/ecommerce";
-        String senha = "19196523Da@";
+        String senha = "MinhaSenha";
         String usuario = "root";
 
         try {
